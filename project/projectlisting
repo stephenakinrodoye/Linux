@@ -1,0 +1,11 @@
+drwxr-xr-x 2 root root 4096 Jan  1 00:00 documentation
+drwxr-xr-x 5 root root 4096 Jan  1 00:00 users
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 rootlisting
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 projectlisting
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 datalisting
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 fstab
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 useradd
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 login.defs
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 passwd
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 group
+-rw-r--r-- 1 root root 1024 Jan  1 00:00 reportquota

@@ -1,0 +1,4 @@
+managers:x:1001:paul
+engineers:x:1002:henry
+marketing:x:1003:suzan
+public:x:1004:paul,henry,suzan

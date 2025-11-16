@@ -1,0 +1,3 @@
+0 1 * * 6 tar -czf /dev/st0 /
+
+0 21 * * 1-5 tar -czf /dev/st0 /project /data

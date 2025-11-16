@@ -1,0 +1,4 @@
+UUID=xxxx-xxxx   /        ext4   errors=remount-ro 0 1
+UUID=yyyy-yyyy   /boot    ext3   defaults          0 2
+UUID=zzzz-zzzz   none     swap   sw                0 0
+/dev/sda3        /data    ext3   defaults,usrquota,grpquota 0 2
